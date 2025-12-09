@@ -1,0 +1,21 @@
+[workspace]
+authors = ["Fernando Ferraz Ribeiro <ffribeiro@gmail.com>"]
+channels = ["conda-forge"]
+name = "ifc0penshell_jupyter"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.11.*"
+ifcopenshell = ">=0.8.3.post1,<0.9"
+ipykernel = ">=7.1.0,<8"
+lark = ">=1.3.1,<2"
+pythonocc-core = ">=7.9.0,<8"
+pythreejs = ">=2.4.2,<3"
+vtk = ">=9.4.2,<10"
+panda3d = ">=1.10.15,<2"
+streamlit = ">=1.52.1,<2"
+
+
